@@ -1,0 +1,129 @@
+.discover-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 24px 40px;
+}
+
+.discover-page h1 {
+  font-size: 2rem;
+  margin: 0 0 4px;
+  font-weight: 800;
+}
+
+.discover-subtitle {
+  color: #666;
+  margin: 0 0 24px;
+}
+
+.discover-filters {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+
+.filter-selects {
+  display: flex;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.filter-selects select {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid #2a2a3e;
+  background: #1a1a2e;
+  color: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+}
+
+.filter-selects select:focus {
+  border-color: #e50914;
+}
+
+.genre-pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+.pill {
+  padding: 8px 18px;
+  border: 1px solid #2a2a3e;
+  border-radius: 20px;
+  background: transparent;
+  color: #888;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.pill:hover { color: #fff; border-color: #555; }
+
+.pill.active {
+  background: #e50914;
+  border-color: #e50914;
+  color: #fff;
+  font-weight: 600;
+}
+
+.year-select {
+  padding: 8px 32px 8px 14px;
+  border-radius: 10px;
+  border: 1px solid #2a2a3e;
+  background: #1a1a2e;
+  color: #fff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  outline: none;
+  appearance: none;
+}
+
+.year-select:focus { border-color: #e50914; }
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 20px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.no-results span { font-size: 3rem; }
+.no-results p { color: #666; margin-top: 12px; }
+
+@media (max-width: 640px) {
+  .discover-page {
+    padding: 24px 16px 28px;
+  }
+
+  .discover-page h1 {
+    font-size: 1.6rem;
+  }
+
+  .discover-filters {
+    gap: 12px;
+  }
+
+  .filter-selects {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .filter-selects select {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+  }
+}

@@ -1,0 +1,137 @@
+.search-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+}
+
+.search-hero {
+  text-align: center;
+  padding: 48px 0 32px;
+}
+
+.search-hero h1 {
+  font-size: 2rem;
+  margin: 0 0 20px;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  max-width: 560px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 14px 18px;
+  border: 2px solid #2a2a3e;
+  border-radius: 12px 0 0 12px;
+  background: #12122a;
+  color: #fff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-box input:focus { border-color: #e50914; }
+
+.search-box button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 0 12px 12px 0;
+  background: #e50914;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-box button:hover { background: #c50812; }
+
+.suggestions {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #1a1a2e;
+  border: 1px solid #2a2a3e;
+  border-radius: 12px;
+  margin-top: 4px;
+  list-style: none;
+  padding: 8px 0;
+  z-index: 10;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.suggestions li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.suggestions li:hover { background: rgba(255,255,255,0.05); }
+
+.suggestions li img {
+  width: 36px;
+  height: 54px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.sug-title { font-size: 0.9rem; font-weight: 500; }
+.sug-year { font-size: 0.8rem; color: #666; margin-left: 8px; }
+
+.result-count {
+  color: #888;
+  margin-bottom: 20px;
+  font-size: 0.95rem;
+}
+
+.no-results {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.no-results span { font-size: 3rem; }
+.no-results p { color: #666; margin-top: 12px; }
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 640px) {
+  .search-page {
+    padding: 0 16px 28px;
+  }
+
+  .search-hero {
+    padding: 28px 0 20px;
+  }
+
+  .search-hero h1 {
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+  }
+
+  .search-box input {
+    padding: 12px 14px;
+    font-size: 0.95rem;
+  }
+
+  .search-box button {
+    padding: 12px 14px;
+    font-size: 0.9rem;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+  }
+}
